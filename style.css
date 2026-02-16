@@ -1,0 +1,75 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.weather-card {
+  background: white;
+  width: 320px;
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+  position: relative;
+  transition: 0.3s;
+}
+
+.weather-card h2 {
+  margin-bottom: 8px;
+}
+
+#icon {
+  width: 90px;
+}
+
+#temp {
+  font-size: 48px;
+  margin: 8px 0;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: #6c63ff;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #554ee6;
+}
+
+.dark-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: none;
+  font-size: 20px;
+}
+
+/* 🌙 DARK MODE */
+body.dark {
+  background: linear-gradient(135deg, #141e30, #243b55);
+}
+
+body.dark .weather-card {
+  background: #1f2933;
+  color: white;
+}
+
+body.dark button {
+  background: #3b82f6;
+}

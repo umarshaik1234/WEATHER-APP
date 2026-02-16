@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Live Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="weather-card" id="card">
+    <button class="dark-btn" onclick="toggleDark()">🌙</button>
+
+    <h2>Live Weather</h2>
+    <p id="location">Detecting location...</p>
+
+    <img id="icon" src="" alt="Weather Icon">
+
+    <h1 id="temp">--°C</h1>
+    <p id="condition">--</p>
+
+    <p>💨 Wind: <span id="wind">--</span> km/h</p>
+
+    <button onclick="getWeather()">Refresh</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
